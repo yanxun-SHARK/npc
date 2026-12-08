@@ -59,7 +59,7 @@ module decode#( parameter DATA_WIDTH =`DATA_W)(
     assign rd   = {inst[11:7]};
     assign immi = {inst[31:20]};
     assign imms = {inst[31:25],inst[11:7]};
-    assign immb = {inst[31],inst[30:25],inst[11:8],inst[7]};
+    assign immb = {inst[31],inst[7],inst[30:25],inst[11:8]};
     assign immu = {inst[31:12]};
     assign immj = {inst[31:31],inst[19:12],inst[20:20],inst[30:21]};
 
